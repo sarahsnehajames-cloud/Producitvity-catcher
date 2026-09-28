@@ -5,7 +5,7 @@ import win32gui
 
 # Configuration
 INACTIVE_THRESHOLD = 300  # seconds (5 minutes)
-FORBIDDEN_KEYWORDS = [ 'Instagram', 'Netflix', 'TikTok','Food']
+FORBIDDEN_KEYWORDS = ['Instagram', 'Netflix', 'TikTok', 'Food']
 
 # Global variables
 work_mode = True  # Set to True to enable monitoring
